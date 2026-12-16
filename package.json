@@ -1,6 +1,6 @@
 {
   "name": "adqproxy",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "High-performance reverse proxy based on Cloudflare Pingora with nginx-style configuration",
   "main": "index.js",
   "bin": {

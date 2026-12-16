@@ -18,6 +18,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Advanced metrics and alerting
 - Plugin system for custom extensions
 
+## [1.0.4] - 2026-12-16
+
+### Changed
+- Bumped Rust dependencies in the committed lockfile: `http` 1.6.0, `serde_json` 1.0.157, `clap` 4.6.10, `env_logger` 0.11.13 (and transitive `jiff` updates)
+
 ### Removed
 - Obsolete `adq-pingora-1.0.0.tgz` build artifact from the repository
 
