@@ -36,7 +36,7 @@ Feature requests are welcome! Please:
 
 #### Prerequisites
 
-- **Rust 1.70+** with cargo
+- **Rust 1.95+** with cargo
 - **Git** for version control
 - **Basic understanding** of HTTP proxies and load balancing
 - **Familiarity with Pingora** framework (helpful but not required)
