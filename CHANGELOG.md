@@ -18,6 +18,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Advanced metrics and alerting
 - Plugin system for custom extensions
 
+## [1.0.5] - 2026-12-28
+
+### Fixed
+- `adqp --version` and the startup log report the released version again; the 1.0.4 npm package was built from a crate still versioned 1.0.3
+
+### Changed
+- `tracing-subscriber` 0.3.24, `serde` 1.0.230 and `pin-project-lite` 0.2.19 in the committed lockfile (the previously locked `serde` and `pin-project-lite` releases were yanked)
+
+### Security
+- Updated `url` to 2.5.9 (RUSTSEC-2026-0592); it is only used by the test dependencies
+
 ## [1.0.4] - 2026-12-16
 
 ### Changed
